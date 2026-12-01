@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-01T09:39:08Z",
+  "generated": "2026-12-01T10:08:25Z",
   "tracks": [
     {
       "file": "lyrics/encore/Answer-Encore.lrc",
@@ -36,7 +36,7 @@
       "artist_norm": "iizukatakeyamizusawaio",
       "album": "White Album2 Original Soundtrack Encore",
       "duration": 276,
-      "lrclib_id": null
+      "lrclib_id": 41382276
     },
     {
       "file": "lyrics/encore/aisuru-kokoro-encore.lrc",
@@ -60,7 +60,7 @@
       "artist_norm": "toumakazusa",
       "album": "White Album2 Original Soundtrack Encore",
       "duration": 283,
-      "lrclib_id": null
+      "lrclib_id": 41382084
     },
     {
       "file": "lyrics/encore/kokoro-encore-romaji.lrc",
@@ -156,7 +156,7 @@
       "artist_norm": "iizukatakeya",
       "album": "White Album2 Original Soundtrack Encore",
       "duration": 247,
-      "lrclib_id": null
+      "lrclib_id": 41381767
     },
     {
       "file": "lyrics/encore/todokanai-koi-haruki-encore.lrc",
@@ -168,7 +168,7 @@
       "artist_norm": "kitaharaharuki",
       "album": "White Album2 Original Soundtrack Encore",
       "duration": 347,
-      "lrclib_id": null
+      "lrclib_id": 41381681
     },
     {
       "file": "lyrics/encore/white-album-encore.lrc",
@@ -288,7 +288,7 @@
       "artist_norm": "setsunaogiso",
       "album": "TVanime WHITE ALBUM2 VOCAL COLLECTION",
       "duration": 284,
-      "lrclib_id": null
+      "lrclib_id": 41383236
     },
     {
       "file": "lyrics/vocal-collection/taisetsuna-kimi-he-setsuna-vc.lrc",
@@ -300,7 +300,7 @@
       "artist_norm": "setsunaogiso",
       "album": "TVanime WHITE ALBUM2 VOCAL COLLECTION",
       "duration": 298,
-      "lrclib_id": null
+      "lrclib_id": 41383080
     },
     {
       "file": "lyrics/vocal-collection/todokanai-koi-live-at-campus-fes.lrc",
