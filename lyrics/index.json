@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-01T07:37:33Z",
+  "generated": "2026-12-01T09:39:08Z",
   "tracks": [
     {
       "file": "lyrics/encore/Answer-Encore.lrc",
@@ -24,6 +24,42 @@
       "artist_norm": "setsunaogiso",
       "album": "White Album2 Original Soundtrack Encore",
       "duration": 411,
+      "lrclib_id": null
+    },
+    {
+      "file": "lyrics/encore/aisuru-kokoro-encore.lrc",
+      "title": "Aisuru Kokoro",
+      "title_kanji": "愛する心",
+      "title_norm": "aisurukokoro",
+      "title_kanji_norm": "愛する心",
+      "artist": "Iizuka Takeya, Mizusawa Io",
+      "artist_norm": "iizukatakeyamizusawaio",
+      "album": "White Album2 Original Soundtrack Encore",
+      "duration": 276,
+      "lrclib_id": null
+    },
+    {
+      "file": "lyrics/encore/aisuru-kokoro-encore.lrc",
+      "title": "Aisuru Kokoro",
+      "title_kanji": "愛する心",
+      "title_norm": "aisurukokoro",
+      "title_kanji_norm": "愛する心",
+      "artist": "Setsuna Ogiso",
+      "artist_norm": "setsunaogiso",
+      "album": "White Album2 Original Soundtrack Encore",
+      "duration": 276,
+      "lrclib_id": null
+    },
+    {
+      "file": "lyrics/encore/koi-no-youna-kazusa-encore.lrc",
+      "title": "Koi no Youna",
+      "title_kanji": "恋のような",
+      "title_norm": "koinoyouna",
+      "title_kanji_norm": "恋のような",
+      "artist": "Touma Kazusa",
+      "artist_norm": "toumakazusa",
+      "album": "White Album2 Original Soundtrack Encore",
+      "duration": 283,
       "lrclib_id": null
     },
     {
@@ -109,6 +145,30 @@
       "album": "White Album2 Original Soundtrack Encore",
       "duration": 240,
       "lrclib_id": 41358717
+    },
+    {
+      "file": "lyrics/encore/sound-of-destiny-takeya-encore.lrc",
+      "title": "SOUND OF DESTINY",
+      "title_kanji": null,
+      "title_norm": "soundofdestiny",
+      "title_kanji_norm": null,
+      "artist": "Iizuka Takeya",
+      "artist_norm": "iizukatakeya",
+      "album": "White Album2 Original Soundtrack Encore",
+      "duration": 247,
+      "lrclib_id": null
+    },
+    {
+      "file": "lyrics/encore/todokanai-koi-haruki-encore.lrc",
+      "title": "Todokanai Koi",
+      "title_kanji": "届かない恋",
+      "title_norm": "todokanaikoi",
+      "title_kanji_norm": "届かない恋",
+      "artist": "Kitahara Haruki",
+      "artist_norm": "kitaharaharuki",
+      "album": "White Album2 Original Soundtrack Encore",
+      "duration": 347,
+      "lrclib_id": null
     },
     {
       "file": "lyrics/encore/white-album-encore.lrc",
@@ -217,6 +277,30 @@
       "album": "TVanime WHITE ALBUM2 VOCAL COLLECTION",
       "duration": 243,
       "lrclib_id": 41359047
+    },
+    {
+      "file": "lyrics/vocal-collection/koi-no-youna-setsuna-vc.lrc",
+      "title": "Koi no Youna",
+      "title_kanji": "恋のような",
+      "title_norm": "koinoyouna",
+      "title_kanji_norm": "恋のような",
+      "artist": "Setsuna Ogiso",
+      "artist_norm": "setsunaogiso",
+      "album": "TVanime WHITE ALBUM2 VOCAL COLLECTION",
+      "duration": 284,
+      "lrclib_id": null
+    },
+    {
+      "file": "lyrics/vocal-collection/taisetsuna-kimi-he-setsuna-vc.lrc",
+      "title": "Taisetsuna Kimi He",
+      "title_kanji": "大切な君へ",
+      "title_norm": "taisetsunakimihe",
+      "title_kanji_norm": "大切な君へ",
+      "artist": "Setsuna Ogiso",
+      "artist_norm": "setsunaogiso",
+      "album": "TVanime WHITE ALBUM2 VOCAL COLLECTION",
+      "duration": 298,
+      "lrclib_id": null
     },
     {
       "file": "lyrics/vocal-collection/todokanai-koi-live-at-campus-fes.lrc",
